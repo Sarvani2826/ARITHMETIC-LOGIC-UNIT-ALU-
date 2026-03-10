@@ -29,3 +29,7 @@ After designing the ALU module, a testbench is created to verify the functionali
 The simulation of the ALU design is carried out using the Vivado simulation tool, which allows the designer to observe both the waveform and console outputs. During simulation, the select signal is changed step by step to trigger different operations, and the resulting outputs are checked to confirm that the ALU behaves as expected.
 
 Overall, this task demonstrates the practical implementation of a fundamental digital component using Verilog. It helps in understanding how arithmetic and logical operations are implemented at the hardware level and how simulation tools can be used to verify digital designs before hardware implementation. The successful completion of this task confirms that the ALU design correctly performs all specified operations and meets the intended functional requirements.
+
+## OUTPUT
+
+<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/02008e95-631b-498e-aa4e-c0f08ec25667" />
